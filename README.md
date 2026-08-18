@@ -1,8 +1,8 @@
-# 🏥 AI Healthcare Operations Analytics
+# 🏥 Healthcare Operations Analytics
 
 ## 📌 Project Overview
 
-AI Healthcare Operations Analytics is an interactive Power BI dashboard developed to analyze Emergency Room (ER) operations and patient management data. The solution transforms healthcare data into actionable insights, enabling hospital administrators and healthcare stakeholders to optimize patient flow, improve service quality, and enhance operational efficiency.
+Healthcare Operations Analytics is an interactive Power BI dashboard developed to analyze Emergency Room (ER) operations and patient management data. The solution transforms healthcare data into actionable insights, enabling hospital administrators and healthcare stakeholders to optimize patient flow, improve service quality, and enhance operational efficiency.
 
 The dashboard provides comprehensive visibility into:
 
